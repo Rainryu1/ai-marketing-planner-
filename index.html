@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Create a practical first-draft marketing plan for your brand, store, creator business, or affiliate campaigns.">
+  <title>AI Marketing Planner — AI Business Workforce</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AI Business Workforce home">
+      <span class="brand-mark">BW</span>
+      <span><strong>Business Workforce</strong><small>AI MARKETING PLANNER</small></span>
+    </a>
+    <span class="local-label"><span class="status-dot"></span> Runs locally</span>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">YOUR CAMPAIGN STARTS HERE</p>
+      <h1>Turn your next idea<br><span>into a clear plan.</span></h1>
+      <p class="intro-copy">Build a practical marketing draft with campaign direction, content ideas, a simple calendar, and ready-to-edit captions.</p>
+      <div class="trust-row"><span>✓ No account required</span><span>✓ No API key</span><span>✓ Saved on this device</span></div>
+    </section>
+    <div class="workspace">
+      <section class="panel form-panel" aria-labelledby="form-title">
+        <div class="panel-heading"><div><p class="eyebrow">STEP 01</p><h2 id="form-title">Tell us about your campaign</h2></div><span class="step-count">01 / 02</span></div>
+        <form id="planner-form">
+          <label for="business">Brand or business name <span class="optional">Optional</span></label>
+          <input id="business" name="business" maxlength="80" placeholder="e.g. Luna Skin Studio">
+          <div class="field-grid">
+            <div><label for="segment">I am a... <span class="required">*</span></label>
+              <select id="segment" name="segment" required>
+                <option value="">Choose one</option><option value="Brand">Brand</option><option value="Online seller">Online seller</option><option value="Content creator">Content creator</option><option value="Affiliate">Affiliate</option>
+              </select></div>
+            <div><label for="objective">Main goal <span class="required">*</span></label>
+              <select id="objective" name="objective" required>
+                <option value="">Choose a goal</option><option value="Increase awareness">Increase awareness</option><option value="Get more engagement">Get more engagement</option><option value="Generate leads">Generate leads</option><option value="Drive sales">Drive sales</option><option value="Launch a product">Launch a product</option>
+              </select></div>
+          </div>
+          <label for="product">What are you promoting? <span class="required">*</span></label>
+          <textarea id="product" name="product" rows="3" maxlength="500" required placeholder="Describe your product, service, offer, or content niche..."></textarea>
+          <label for="audience">Who do you want to reach? <span class="required">*</span></label>
+          <textarea id="audience" name="audience" rows="2" maxlength="300" required placeholder="e.g. Busy professionals aged 25–40 who want simple skincare"></textarea>
+          <div class="field-grid">
+            <div><label for="channel">Main platform</label>
+              <select id="channel" name="channel"><option>Instagram</option><option>TikTok</option><option>Facebook</option><option>YouTube</option><option>LinkedIn</option><option>Multiple platforms</option></select></div>
+            <div><label for="duration">Campaign length</label>
+              <select id="duration" name="duration"><option value="7">7 days</option><option value="14">14 days</option><option value="30">30 days</option></select></div>
+          </div>
+          <label for="tone">Brand voice</label>
+          <select id="tone" name="tone"><option value="Friendly and helpful">Friendly and helpful</option><option value="Professional and clear">Professional and clear</option><option value="Bold and energetic">Bold and energetic</option><option value="Warm and inspirational">Warm and inspirational</option><option value="Playful and casual">Playful and casual</option></select>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button class="button button-primary full" type="submit"><span>Create my marketing plan</span><span aria-hidden="true">→</span></button>
+          <p class="form-note">This planner uses built-in templates. Review and adapt suggestions before publishing.</p>
+        </form>
+      </section>
+      <section class="panel result-panel" aria-labelledby="result-title" aria-live="polite">
+        <div class="panel-heading"><div><p class="eyebrow">STEP 02</p><h2 id="result-title">Your plan will appear here</h2></div><span class="result-icon">✳</span></div>
+        <div id="empty-state" class="empty-state"><div class="empty-illustration">✦</div><h3>A little clarity goes a long way.</h3><p>Complete the campaign details and create your first draft. Your strategy and content schedule will be organized here.</p><div class="empty-lines"><i></i><i></i><i></i></div></div>
+        <div id="results" hidden></div>
+      </section>
+    </div>
+    <footer><span>AI BUSINESS WORKFORCE</span><span>Early MVP · Your data stays in this browser</span></footer>
+  </main>
+  <noscript><p class="noscript">Please enable JavaScript to use the marketing planner.</p></noscript>
+</body>
+</html>
